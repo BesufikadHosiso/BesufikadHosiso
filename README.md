@@ -49,3 +49,5 @@ React · TypeScript · Next.js · Tailwind CSS · Node.js · SQLite · MongoDB
 LinkedIn: [https://www.linkedin.com/in/besufikad-hosiso-23a2313aa/]
 Portfolio: [https://besufikadhosiso.vercel.app]
 Open to junior/entry-level frontend or full-stack roles in Addis Ababa.
+
+[![LevelGit progress](https://levelgit.vercel.app/api/widget/besuhosiso.svg)](https://levelgit.vercel.app/u/besuhosiso)
